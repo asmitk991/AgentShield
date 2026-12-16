@@ -1,6 +1,6 @@
 # AgentShield
 
-AgentShield is a local, deterministic AI application security testing lab. It exercises a deliberately vulnerable assistant, records observable evidence, scores scan results, changes local security controls, and retests them. It requires no model API key and does not call a hosted model.
+AgentShield is a local, deterministic AI application security testing lab/prototype. It exercises a deliberately vulnerable assistant, records observable evidence, scores scan results, changes local security controls, and retests them. It requires no model API key and does not call a hosted model.
 
 ## Why it exists
 
